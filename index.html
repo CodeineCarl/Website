@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casino Cards Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section - The Table -->
+    <section id="hero" class="hero-table">
+        <div class="table-frame">
+            <div class="hero-content">
+                <!-- Featured Project Card (Left) -->
+                <div class="featured-card-container">
+                    <div class="playing-card featured-card" id="featuredCard">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <div class="card-corner top-left">
+                                    <div class="corner-value">A</div>
+                                    <div class="corner-suit">♠</div>
+                                </div>
+                                <div class="card-center">
+                                    <h3>Featured Project</h3>
+                                    <p class="project-title">Casino Portfolio</p>
+                                </div>
+                                <div class="card-corner bottom-right">
+                                    <div class="corner-value">A</div>
+                                    <div class="corner-suit">♠</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Text & CTA Chips (Right) -->
+                <div class="hero-text">
+                    <h1 class="hero-title">Welcome my Table</h1>
+                    <div class="cta-chips">
+                        <button class="chip-button black-chip" onclick="scrollToSection('projects')">
+                            <span class="chip-value">View Projects</span>
+                            <span class="chip-suit">♠</span>
+                        </button>
+                        <button class="chip-button gold-chip" onclick="scrollToSection('contact')">
+                            <span class="chip-value">Get In Touch</span>
+                            <span class="chip-suit">♦</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Decorative Chips & Dice -->
+            <div class="decorative-chips">
+                <div class="chip chip-red parallax-item" data-speed="2"></div>
+                <div class="chip chip-black parallax-item" data-speed="3"></div>
+                <div class="chip chip-gold parallax-item" data-speed="1.5"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section - Card Deck -->
+    <section id="projects" class="projects-section">
+        <div class="section-container">
+            <h2 class="section-title">The Deck</h2>
+            <p class="section-subtitle">What I Do - Hover to reveal</p>
+
+            <div class="card-deck">
+                <!-- Card 1: MLBB Gaming -->
+                <div class="playing-card project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-corner top-left">
+                                <div class="corner-value">K</div>
+                                <div class="corner-suit hearts">♥</div>
+                            </div>
+                            <div class="card-center">
+                                <h3 class="project-name">MLBB Gaming</h3>
+                                <div class="project-tags">
+                                    <span class="tag">Competitive</span>
+                                    <span class="tag">Ranked</span>
+                                    <span class="tag">Strategy</span>
+                                </div>
+                            </div>
+                            <div class="card-corner bottom-right">
+                                <div class="corner-value">K</div>
+                                <div class="corner-suit hearts">♥</div>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <div class="card-back-content">
+                                <h3>MLBB Gaming</h3>
+                                <img src="Rank.jpg" alt="My MLBB Rank" style="width: 100%; max-width: 250px; border-radius: 8px; margin: 10px 0;">
+                                <p>Grinding ranks in Mobile Legends, League of Legends, and Valorant. Always pushing for the next tier.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Crypto Trading -->
+                <div class="playing-card project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-corner top-left">
+                                <div class="corner-value">Q</div>
+                                <div class="corner-suit">♠</div>
+                            </div>
+                            <div class="card-center">
+                                <h3 class="project-name">Crypto Trading</h3>
+                                <div class="project-tags">
+                                    <span class="tag">Markets</span>
+                                    <span class="tag">Analysis</span>
+                                    <span class="tag">Trading</span>
+                                </div>
+                            </div>
+                            <div class="card-corner bottom-right">
+                                <div class="corner-value">Q</div>
+                                <div class="corner-suit">♠</div>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <div class="card-back-content">
+                                <h3>Crypto Trading</h3>
+                                <div style="font-size: 80px; margin: 15px 0;">₿</div>
+                                <p>Learning the markets, analyzing trends, and making strategic trades. Every chart tells a story.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Basketball -->
+                <div class="playing-card project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-corner top-left">
+                                <div class="corner-value">J</div>
+                                <div class="corner-suit diamonds">♦</div>
+                            </div>
+                            <div class="card-center">
+                                <h3 class="project-name">Basketball</h3>
+                                <div class="project-tags">
+                                    <span class="tag">Sports</span>
+                                    <span class="tag">Active</span>
+                                    <span class="tag">Team Play</span>
+                                </div>
+                            </div>
+                            <div class="card-corner bottom-right">
+                                <div class="corner-value">J</div>
+                                <div class="corner-suit diamonds">♦</div>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <div class="card-back-content">
+                                <h3>Basketball</h3>
+                                <div style="font-size: 80px; margin: 15px 0;">🏀</div>
+                                <p>Hitting the court when I can. Whether it's a pickup game or practice, basketball keeps me active and competitive.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Coding -->
+                <div class="playing-card project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-corner top-left">
+                                <div class="corner-value">A</div>
+                                <div class="corner-suit">♣</div>
+                            </div>
+                            <div class="card-center">
+                                <h3 class="project-name">Coding</h3>
+                                <div class="project-tags">
+                                    <span class="tag">Building</span>
+                                    <span class="tag">Learning</span>
+                                    <span class="tag">Creating</span>
+                                </div>
+                            </div>
+                            <div class="card-corner bottom-right">
+                                <div class="corner-value">A</div>
+                                <div class="corner-suit">♣</div>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <div class="card-back-content">
+                                <h3>Coding</h3>
+                                <div style="font-size: 80px; margin: 15px 0;">💻</div>
+                                <p>Building projects, exploring new tech, and turning ideas into reality. Always learning, always creating.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section - Chip Rack -->
+    <section id="skills" class="skills-section">
+        <div class="section-container">
+            <h2 class="section-title">The Chip Rack</h2>
+            <p class="section-subtitle">Stack your bets on these technologies</p>
+
+            <div class="chip-rack">
+                <div class="skill-chip" data-skill="html">
+                    <span class="chip-label">HTML</span>
+                    <span class="chip-denomination">100</span>
+                </div>
+                <div class="skill-chip" data-skill="css">
+                    <span class="chip-label">CSS</span>
+                    <span class="chip-denomination">100</span>
+                </div>
+                <div class="skill-chip" data-skill="javascript">
+                    <span class="chip-label">JavaScript</span>
+                    <span class="chip-denomination">95</span>
+                </div>
+                <div class="skill-chip" data-skill="react">
+                    <span class="chip-label">React</span>
+                    <span class="chip-denomination">90</span>
+                </div>
+                <div class="skill-chip" data-skill="typescript">
+                    <span class="chip-label">TypeScript</span>
+                    <span class="chip-denomination">85</span>
+                </div>
+                <div class="skill-chip" data-skill="node">
+                    <span class="chip-label">Node.js</span>
+                    <span class="chip-denomination">80</span>
+                </div>
+                <div class="skill-chip" data-skill="python">
+                    <span class="chip-label">Python</span>
+                    <span class="chip-denomination">75</span>
+                </div>
+                <div class="skill-chip" data-skill="mongodb">
+                    <span class="chip-label">MongoDB</span>
+                    <span class="chip-denomination">70</span>
+                </div>
+                <div class="skill-chip" data-skill="tailwind">
+                    <span class="chip-label">Tailwind</span>
+                    <span class="chip-denomination">90</span>
+                </div>
+                <div class="skill-chip" data-skill="git">
+                    <span class="chip-label">Git</span>
+                    <span class="chip-denomination">85</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section - Dealer Notes -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <h2 class="section-title">Dealer Notes</h2>
+
+            <div class="dealer-card">
+                <div class="card-frame">
+                    <div class="suit-pip-frame">
+                        <div class="pip">♠</div>
+                        <div class="pip hearts">♥</div>
+                        <div class="pip diamonds">♦</div>
+                        <div class="pip">♣</div>
+                    </div>
+                    <div class="dealer-content">
+                        <h3>About Me</h3>
+                        <p>Hi! I'm Ethan a gamer and builder at heart. I play MLBB, League of Legends, and Valorant. I code, explore new tech, and trade crypto. I play basketball when I can. Most days, I'm either grinding ranks or learning the markets. My favorite time is always with family and friends—good food, loud laughs, and chill moments. I'm curious, competitive, and always up for a challenge.</p>
+
+                        <div class="music-section">
+                            <h4>My Playlist</h4>
+                            <p class="music-description">Press play to listen along</p>
+                            <div class="music-players">
+                                <!--
+                                    TO UPDATE SONGS:
+                                    1. Go to Spotify (web or app)
+                                    2. Find your song
+                                    3. Click the three dots (...) → Share → Embed track
+                                    4. Copy the entire iframe code
+                                    5. Replace the iframe below with your copied code
+                                    6. Make sure to keep the surrounding div with class="music-player-item"
+                                -->
+
+                                <!-- Song 1: Oceans and Engines - NIKI -->
+                                <div class="music-player-item">
+                                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0XZW4ZKXOwo9kCyDpXGNc7?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                                </div>
+
+                                <!-- Song 2: Dominga - Nateman -->
+                                <div class="music-player-item">
+                                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4Nyyfm1HlgI2QsaKfuu6Ol?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                                </div>
+
+                                <!-- Song 3: Cry - Cigarettes After Sex -->
+                                <div class="music-player-item">
+                                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7mDTvYD2ieE4Q28XFziMfJ?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                                </div>
+
+                                <!-- Song 4: Numb - Linkin Park -->
+                                <div class="music-player-item">
+                                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2nLtzopw4rPReszdYBJU6h?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                                </div>
+
+                                <!-- Song 5: Delusional - Chris Brown -->
+                                <div class="music-player-item">
+                                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4i1wik8DtU7eqSEWRsTHuP?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - Roll the Dice -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <h2 class="section-title">Roll the Dice</h2>
+            <p class="section-subtitle">Take a chance and reach out</p>
+
+            <div class="dice-form-container">
+                <form id="contactForm" class="dice-form">
+                    <div class="form-group">
+                        <div class="dice-input">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="dice-input">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="dice-input">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone (optional)">
+                        </div>
+                        <span class="error-message" id="phoneError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="dice-input textarea">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+
+                    <button type="submit" class="chip-button black-chip submit-dice">
+                        <span class="chip-value">Send Message</span>
+                        <span class="chip-suit">♠</span>
+                    </button>
+
+                    <div class="success-message" id="successMessage">
+                        <span>🎲</span> Message sent successfully!
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Casino Cards Portfolio. All bets placed responsibly.</p>
+            <div class="footer-chips">
+                <span class="mini-suit">♠</span>
+                <span class="mini-suit hearts">♥</span>
+                <span class="mini-suit diamonds">♦</span>
+                <span class="mini-suit">♣</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
